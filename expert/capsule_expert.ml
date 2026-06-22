@@ -43,7 +43,7 @@ let initial = Access.(unsafe_mk ())
 
 module TLS = Basement.Stdlib_shim.Domain.Safe.TLS
 
-let initial_key =
+let _initial_key =
   let key = TLS.new_key (fun _ -> false) in
   TLS.set key true;
   key
