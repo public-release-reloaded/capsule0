@@ -415,7 +415,7 @@ module Data : sig
       : 'a 'b 'k.
       password:'k Password.Shared.t -> f:('a -> 'b) -> ('a, 'k) data -> ('b, 'k) t
 
-    (** Functions to work with [('a, 'k) t @ local]. *)
+    (** Functions to work with [('a, 'k) t]. *)
     module Local : sig
       (** [wrap ~access v] returns a pointer to the local value [v], which lives in the
           sub-capsule of ['k]. ['k] is always the current capsule. *)
@@ -474,7 +474,7 @@ module Data : sig
     end
   end
 
-  (** Functions to work with [('a, 'k) t @ local]. *)
+  (** Functions to work with [('a, 'k) t]. *)
   module Local : sig
     (** [wrap ~access v] returns a pointer to the local value [v], which lives in the
         capsule ['k]. ['k] is always the current capsule. *)
